@@ -1,0 +1,76 @@
+/* 1 🚩 */
+/* .grid-container {
+  display: grid;
+  grid-template-columns: 200px 200px 200px;
+  grid-template-rows: 200px 200px 200px;
+  gap: 1em;
+
+  justify-items: center;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+}
+
+.item {
+  width: 80px;
+  height: 80px;
+  padding: 2em;
+  background-color: royalblue;
+  color: white;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 2rem;
+} */
+
+/* 2 Bento Grids 🚩 */
+/* .grid-container {
+  height: 100vh;
+  display: grid;
+  grid-auto-columns: 200px;
+  grid-auto-rows: 200px;
+  gap: 1em;
+  justify-content: center;
+  align-content: center;
+  grid-template-areas:
+    'box-1 box-2 box-2 box-3'
+    'box-1 box-4 box-5 box-5';
+}
+
+.box {
+  background-color: royalblue;
+}
+
+@media (max-width: 56em) {
+  .grid-container {
+    grid-template-areas:
+      'box-1 box-1 box-2'
+      'box-1 box-1 box-3'
+      'box-4 box-5 box-5';
+  }
+}
+
+@media (max-width: 42em) {
+  .grid-container {
+    grid-template-areas:
+      'box-1 box-2'
+      'box-3 box-2'
+      'box-3 box-4'
+      'box-5 box-4';
+  }
+} */
+
+/* 3 🚩 */
+.grid-container {
+  height: 100vh;
+  justify-content: center;
+  align-content: center;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.item {
+  background-color: royalblue;
+  height: 200px;
+}
