@@ -20,6 +20,14 @@
   <div class="box" style="grid-area: box-5"></div>
 </div> -->
 
+<button class="fixed top-5 right-5 z-50 bg-blue-500" (click)="capture()">capture</button>
+
+@if(imagePreview()) {
+<div class="bg-yellow-500 p-10">
+  <img [src]="imagePreview()" class="w-[90%] h-80 rounded-md" />
+</div>
+} @else {
+
 <!-- 3 🚩 -->
 <div class="grid-container">
   <div class="item"></div>
@@ -34,3 +42,56 @@
   <div class="item"></div>
   <div class="item"></div>
 </div>
+<div class="grid-container">
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+</div>
+<div class="grid-container">
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+</div>
+<div class="grid-container">
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+  <div class="item"></div>
+</div>
+<div class="grid-container">
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+  <div class="item bg-red-500!"></div>
+</div>
+}

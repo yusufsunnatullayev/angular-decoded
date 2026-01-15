@@ -6,7 +6,7 @@ import { RouterLink } from '@angular/router';
   templateUrl: './home.html',
   imports: [RouterLink],
 })
-export class HomeComponent implements OnInit {
+export default class HomeComponent implements OnInit {
   navigations = [
     {
       id: 1,
@@ -32,6 +32,11 @@ export class HomeComponent implements OnInit {
       id: 5,
       title: 'Search Controll',
       path: '/search-controll',
+    },
+    {
+      id: 6,
+      title: 'Rxjs',
+      path: '/rxjs',
     },
   ];
 

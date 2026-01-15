@@ -9,7 +9,7 @@ import { WeatherWidgetComponent } from './components/weather-widget/weather-widg
   templateUrl: './patterns-example.html',
   imports: [WidgetWrapperComponent, VelocityWidgetComponent, WeatherWidgetComponent],
 })
-export class PatternsExampleComponent implements OnInit {
+export default class PatternsExampleComponent implements OnInit {
   constructor() {}
 
   ngOnInit(): void {}

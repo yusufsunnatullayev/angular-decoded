@@ -9,7 +9,7 @@ import { InputComponent } from './components/input/input';
   styleUrls: ['./forms.css'],
   imports: [ReactiveFormsModule, InputComponent],
 })
-export class FormsComponent implements OnInit {
+export default class FormsComponent implements OnInit {
   private fb = inject(FormBuilder);
 
   form = this.fb.group({

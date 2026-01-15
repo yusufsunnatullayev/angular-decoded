@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { MatFormField, MatPrefix } from '@angular/material/form-field';
 import { MatIcon } from '@angular/material/icon';
-import { CustomFormFieldControlComponent } from '../custom-form-field-controll/custom-form-field-controll';
+import { CustomFormFieldControlComponent } from '../custom-form-field-control/custom-form-field-control';
 
 @Component({
   selector: 'app-search-form-field-container',

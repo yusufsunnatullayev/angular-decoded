@@ -1,0 +1,28 @@
+<div class="w-full h-screen flex flex-col gap-5 items-center justify-center">
+  <!-- 1 🚩 -->
+  <button matButton="filled" (click)="dispatchOrder()">Order Durum</button>
+  <div class="flex items-center gap-3">
+    <button matButton="outlined" (click)="_flatBread.next('flat bread')">Add Flat bread</button>
+    <button matButton="outlined" (click)="_meat.next('meat')">Add meat</button>
+    <button matButton="outlined" (click)="_sauce.next('sauce')">Add sauce</button>
+    <button matButton="outlined" (click)="_tomato.next('tomato')">Add tomato</button>
+    <button matButton="outlined" (click)="_cabbage.next('cabbage')">Add cabbage</button>
+  </div>
+
+  @if(delivery$ | async; as product){ @if(product.product.length > 0){
+  <section>
+    <h4>Enjoy</h4>
+    <div class="flex items-start gap-4">
+      <h5>Ingredients</h5>
+      <pre>{{ product | json }}</pre>
+    </div>
+  </section>
+  } }
+
+  <!-- 2 🚩 -->
+  <!-- <div class="flex items-center gap-3">
+    <button matButton="outlined" (click)="order.next({ id: 1 })">Client 1 orders</button>
+    <button matButton="outlined" (click)="order.next({ id: 2 })">Client 2 orders</button>
+    <button matButton="outlined" (click)="order.next({ id: 3 })">Client 3 orders</button>
+  </div> -->
+</div>

@@ -1,5 +1,6 @@
 import { CdkMenuModule } from '@angular/cdk/menu';
-import { Component, OnInit } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
+import { ActivatedRoute, Router } from '@angular/router';
 
 @Component({
   standalone: true,
@@ -8,8 +9,13 @@ import { Component, OnInit } from '@angular/core';
   styleUrl: './cdk.css',
   imports: [CdkMenuModule],
 })
-export class CdkComponent implements OnInit {
+export default class CdkComponent implements OnInit {
+  private router = inject(Router);
+  private activatedRoute = inject(ActivatedRoute);
   constructor() {}
 
-  ngOnInit(): void {}
+  ngOnInit(): void {
+    console.log('Router:', this.router);
+    console.log('Activated Route:', this.activatedRoute);
+  }
 }

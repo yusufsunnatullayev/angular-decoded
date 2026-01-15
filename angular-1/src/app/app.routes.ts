@@ -1,34 +1,34 @@
 import { Routes } from '@angular/router';
-import { HomeComponent } from './features/home/home';
-import { CssLessonComponent } from './features/css-lesson/css-lesson';
-import { CdkComponent } from './features/cdk/cdk';
-import { FormsComponent } from './features/forms/forms';
-import { PatternsExampleComponent } from './features/patterns-example/patterns-example';
-import { SearchControllComponent } from './features/search-control/search-control';
+import { authGuard } from './core/guards/auth.guard';
 
 export const routes: Routes = [
   {
     path: '',
-    component: HomeComponent,
+    loadComponent: () => import('./features/home/home'),
   },
   {
     path: 'css-lesson',
-    component: CssLessonComponent,
+    canActivate: [authGuard],
+    loadComponent: () => import('./features/css-lesson/css-lesson'),
   },
   {
     path: 'cdk',
-    component: CdkComponent,
+    loadComponent: () => import('./features/cdk/cdk'),
   },
   {
     path: 'forms',
-    component: FormsComponent,
+    loadComponent: () => import('./features/forms/forms'),
   },
   {
     path: 'patterns-example',
-    component: PatternsExampleComponent,
+    loadComponent: () => import('./features/patterns-example/patterns-example'),
   },
   {
     path: 'search-controll',
-    component: SearchControllComponent,
+    loadComponent: () => import('./features/search-control/search-control'),
+  },
+  {
+    path: 'rxjs',
+    loadComponent: () => import('./features/rxjs/rxjs'),
   },
 ];
