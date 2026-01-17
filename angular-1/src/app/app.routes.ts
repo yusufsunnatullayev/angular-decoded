@@ -31,4 +31,8 @@ export const routes: Routes = [
     path: 'rxjs',
     loadComponent: () => import('./features/rxjs/rxjs'),
   },
+  {
+    path: 'checkbox',
+    loadComponent: () => import('./features/checkbox/checkbox'),
+  },
 ];

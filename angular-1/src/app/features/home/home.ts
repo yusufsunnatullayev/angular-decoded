@@ -38,6 +38,11 @@ export default class HomeComponent implements OnInit {
       title: 'Rxjs',
       path: '/rxjs',
     },
+    {
+      id: 7,
+      title: 'Checkbox',
+      path: '/checkbox',
+    },
   ];
 
   constructor() {}
