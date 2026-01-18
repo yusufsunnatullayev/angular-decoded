@@ -35,4 +35,12 @@ export const routes: Routes = [
     path: 'checkbox',
     loadComponent: () => import('./features/checkbox/checkbox'),
   },
+  {
+    path: 'observables',
+    loadComponent: () => import('./features/observables/observables'),
+  },
+  {
+    path: 'structural-directives',
+    loadComponent: () => import('./features/structural-directives/structural-directives'),
+  },
 ];

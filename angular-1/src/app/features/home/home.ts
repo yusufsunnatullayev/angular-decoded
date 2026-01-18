@@ -43,6 +43,16 @@ export default class HomeComponent implements OnInit {
       title: 'Checkbox',
       path: '/checkbox',
     },
+    {
+      id: 8,
+      title: 'Observables',
+      path: '/observables',
+    },
+    {
+      id: 9,
+      title: 'Structural Directives',
+      path: '/structural-directives',
+    },
   ];
 
   constructor() {}

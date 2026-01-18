@@ -1,0 +1,21 @@
+<div class="w-full h-screen flex flex-col items-center justify-center">
+  <h1 class="text-2xl font-bold">Structural Directive</h1>
+
+  <section
+    *hideAfter="5000 as time; then placeholder; let counter = counter"
+    class="bg-blue-800 p-10 rounded-2xl flex items-center justify-center"
+  >
+    <h2>Temporary content</h2>
+    <p>This layout disappear in {{ time() }} seconds. It disappears in {{ counter() }}</p>
+  </section>
+
+  <ng-template #placeholder let-hiddenAfter="hideAfter" let-myDeafult>
+    <section class="bg-red-500">
+      <h2>Placeholder</h2>
+      <p>
+        Here we have some content. It was visibile for {{ hiddenAfter() }} seconds.
+        {{ myDeafult() }}
+      </p>
+    </section>
+  </ng-template>
+</div>

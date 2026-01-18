@@ -1,0 +1,8 @@
+<div class="p-10">
+  <h1>Count: {{ (posts$ | async)?.length }}</h1>
+  <ul>
+    @for (item of posts$ | async; track item.id) {
+      <li>{{ item.title }}</li>
+    }
+  </ul>
+</div>
