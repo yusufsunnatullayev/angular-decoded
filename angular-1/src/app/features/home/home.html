@@ -1,10 +1,10 @@
-<div class="p-10 flex items-center gap-5">
-  @for(item of navigations; track item.id){
-  <button
-    [routerLink]="item.path"
-    class="cursor-pointer bg-blue-500 px-4 py-2 rounded-md text-white font-medium"
-  >
-    {{ item.title }}
-  </button>
+<div class="p-10 flex flex-wrap items-center gap-5">
+  @for (item of navigations; track item.id) {
+    <button
+      [routerLink]="item.path"
+      class="cursor-pointer bg-blue-500 px-4 py-2 rounded-md text-white font-medium"
+    >
+      {{ item.title }}
+    </button>
   }
 </div>

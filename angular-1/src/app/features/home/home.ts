@@ -53,6 +53,11 @@ export default class HomeComponent implements OnInit {
       title: 'Structural Directives',
       path: '/structural-directives',
     },
+    {
+      id: 10,
+      title: 'Template Outlet',
+      path: '/template-outlet',
+    },
   ];
 
   constructor() {}

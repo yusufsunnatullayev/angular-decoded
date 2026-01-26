@@ -13,6 +13,7 @@ export const routes: Routes = [
   },
   {
     path: 'cdk',
+    canMatch: [() => false],
     loadComponent: () => import('./features/cdk/cdk'),
   },
   {
@@ -42,5 +43,9 @@ export const routes: Routes = [
   {
     path: 'structural-directives',
     loadComponent: () => import('./features/structural-directives/structural-directives'),
+  },
+  {
+    path: 'template-outlet',
+    loadComponent: () => import('./features/template-outlet/template-outlet'),
   },
 ];

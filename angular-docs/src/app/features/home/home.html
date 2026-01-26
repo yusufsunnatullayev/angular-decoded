@@ -1,0 +1,10 @@
+<div class="w-full h-screen p-20 flex items-start gap-4">
+  @for (item of routes; track item.id) {
+    <button
+      class="py-2 px-4 rounded-md bg-blue-500 text-white font-medium text-base cursor-pointer"
+      [routerLink]="item.route"
+    >
+      {{ item.label }}
+    </button>
+  }
+</div>
